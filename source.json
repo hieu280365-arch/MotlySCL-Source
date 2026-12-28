@@ -16,6 +16,15 @@
       "tintColor": "FF5500",
       "versions": [
         {
+          "version": "2.5.80",
+          "buildVersion": "227",
+          "date": "2026-12-28T21:51:54+07:00",
+          "localizedDescription": "Log đã làm:\n- Kiến trúc full bài một engine, hết bàn giao khựng AutoMix\n- Bài đầu chờ chuẩn bị, tắt màn hình tự phát\n- Tối ưu: tua không tranh vuốt chuyển bài, đóng menu không dừng nhạc, nội dung không bị mini-player che\n- Đồng bộ theo dõi/tim SoundCloud, giữ lâu menu bài hát, vuốt xoá hàng chờ\nChat Thiết kế giao diện phụ trách nội dung, tab Build IPA chỉ build.",
+          "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-227/MotlySCL-v2.5.80-build227-linux-trollstore.ipa",
+          "size": 8635270,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.5.72",
           "buildVersion": "219",
           "date": "2026-12-28T20:57:39+07:00",
@@ -34,11 +43,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "2.5.72",
-      "versionDate": "2026-12-28T20:57:39+07:00",
-      "versionDescription": "Log đã làm:\n- Vá khựng vòng 3: bỏ bù độ trễ đầu ra thừa, cổng chờ đo PCM thật mới bàn giao\n- Giữ nhạc Drive AutoMix plan thật, TEMPO toàn cục 1%, LOW/HI/MID đã xoá\nChat Thiết kế giao diện phụ trách nội dung, tab Build IPA chỉ build.",
-      "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-219/MotlySCL-v2.5.72-build219-linux-trollstore.ipa",
-      "size": 8520764
+      "version": "2.5.80",
+      "versionDate": "2026-12-28T21:51:54+07:00",
+      "versionDescription": "Log đã làm:\n- Kiến trúc full bài một engine, hết bàn giao khựng AutoMix\n- Bài đầu chờ chuẩn bị, tắt màn hình tự phát\n- Tối ưu: tua không tranh vuốt chuyển bài, đóng menu không dừng nhạc, nội dung không bị mini-player che\n- Đồng bộ theo dõi/tim SoundCloud, giữ lâu menu bài hát, vuốt xoá hàng chờ\nChat Thiết kế giao diện phụ trách nội dung, tab Build IPA chỉ build.",
+      "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-227/MotlySCL-v2.5.80-build227-linux-trollstore.ipa",
+      "size": 8635270
     }
   ],
   "news": []
