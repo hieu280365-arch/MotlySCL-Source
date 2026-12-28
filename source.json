@@ -1,0 +1,36 @@
+{
+  "name": "MotlySCL",
+  "identifier": "org.motlysuana.MotlySCL.source",
+  "subtitle": "Nguồn cập nhật MotlySCL cho LCSign",
+  "description": "Mỗi build mới cập nhật tại đây kèm log đã làm. Làm mới nguồn trong LCSign để nâng cấp.",
+  "iconURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-218/icon.png",
+  "website": "https://github.com/hieu280365-arch/MotlySCL-Source",
+  "apps": [
+    {
+      "name": "MotlySCL",
+      "bundleIdentifier": "org.motlysuana.MotlySCL.ios",
+      "developerName": "Sophia",
+      "subtitle": "Nghe nhạc AutoMix kiểu DJ",
+      "localizedDescription": "App nghe nhạc MotlySCL với AutoMix kiểu DJ/WeDJ.",
+      "iconURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-218/icon.png",
+      "tintColor": "FF5500",
+      "versions": [
+        {
+          "version": "2.5.71",
+          "buildVersion": "218",
+          "date": "2026-12-28T20:16:02+07:00",
+          "localizedDescription": "Log đã làm:\n- Vá khựng vòng 2: bù độ trễ bàn giao AutoMix\n- Nhạc Drive AutoMix plan thật\nChat Thiết kế giao diện phụ trách nội dung, tab Build IPA chỉ build.",
+          "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-218/MotlySCL-v2.5.71-build218-linux-trollstore.ipa",
+          "size": 8521110,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "2.5.71",
+      "versionDate": "2026-12-28T20:16:02+07:00",
+      "versionDescription": "Log đã làm:\n- Vá khựng vòng 2: bù độ trễ bàn giao AutoMix\n- Nhạc Drive AutoMix plan thật\nChat Thiết kế giao diện phụ trách nội dung, tab Build IPA chỉ build.",
+      "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-218/MotlySCL-v2.5.71-build218-linux-trollstore.ipa",
+      "size": 8521110
+    }
+  ],
+  "news": []
+}
