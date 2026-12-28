@@ -18,7 +18,7 @@
         {
           "version": "2.5.72",
           "buildVersion": "219",
-          "date": "2026-12-28T20:44:41+07:00",
+          "date": "2026-12-28T20:57:39+07:00",
           "localizedDescription": "Log đã làm:\n- Vá khựng vòng 3: bỏ bù độ trễ đầu ra thừa, cổng chờ đo PCM thật mới bàn giao\n- Giữ nhạc Drive AutoMix plan thật, TEMPO toàn cục 1%, LOW/HI/MID đã xoá\nChat Thiết kế giao diện phụ trách nội dung, tab Build IPA chỉ build.",
           "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-219/MotlySCL-v2.5.72-build219-linux-trollstore.ipa",
           "size": 8520764,
@@ -35,7 +35,7 @@
         }
       ],
       "version": "2.5.72",
-      "versionDate": "2026-12-28T20:44:41+07:00",
+      "versionDate": "2026-12-28T20:57:39+07:00",
       "versionDescription": "Log đã làm:\n- Vá khựng vòng 3: bỏ bù độ trễ đầu ra thừa, cổng chờ đo PCM thật mới bàn giao\n- Giữ nhạc Drive AutoMix plan thật, TEMPO toàn cục 1%, LOW/HI/MID đã xoá\nChat Thiết kế giao diện phụ trách nội dung, tab Build IPA chỉ build.",
       "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-219/MotlySCL-v2.5.72-build219-linux-trollstore.ipa",
       "size": 8520764
