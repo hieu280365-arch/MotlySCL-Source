@@ -16,6 +16,15 @@
       "tintColor": "FF5500",
       "versions": [
         {
+          "version": "2.5.85",
+          "buildVersion": "232",
+          "date": "2026-12-29T14:41:57+07:00",
+          "localizedDescription": "Log đã làm:\n- Phát tất cả Drive đưa đủ toàn bộ thư mục kể cả thư mục con vào hàng chờ, không loại bài trùng local/đã nghe\n- Khám phá không ghi đè hàng chờ Drive, Tiếp theo hiện số bài\nChat Giao Diện và Hệ Thống phụ trách nội dung, tab Build IPA chỉ build.",
+          "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-232/MotlySCL-v2.5.85-build232-linux-trollstore.ipa",
+          "size": 8683965,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.5.84",
           "buildVersion": "231",
           "date": "2026-12-29T08:57:09+07:00",
@@ -70,11 +79,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "2.5.84",
-      "versionDate": "2026-12-29T08:57:09+07:00",
-      "versionDescription": "Log đã làm:\n- AutoMix đồng bộ tempo theo TEMPO toàn cục\n- Deck A giữ tempo đã chỉnh, bài B khớp BPM hiệu dụng khi hoà, sang hẳn giữ nguyên tempo đã chỉnh\n- Chỉnh TEMPO giữa hoà đồng bộ cả hai deck\nChat Giao Diện và Hệ Thống phụ trách nội dung, tab Build IPA chỉ build.",
-      "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-231/MotlySCL-v2.5.84-build231-linux-trollstore.ipa",
-      "size": 8684006
+      "version": "2.5.85",
+      "versionDate": "2026-12-29T14:41:57+07:00",
+      "versionDescription": "Log đã làm:\n- Phát tất cả Drive đưa đủ toàn bộ thư mục kể cả thư mục con vào hàng chờ, không loại bài trùng local/đã nghe\n- Khám phá không ghi đè hàng chờ Drive, Tiếp theo hiện số bài\nChat Giao Diện và Hệ Thống phụ trách nội dung, tab Build IPA chỉ build.",
+      "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-232/MotlySCL-v2.5.85-build232-linux-trollstore.ipa",
+      "size": 8683965
     }
   ],
   "news": []
