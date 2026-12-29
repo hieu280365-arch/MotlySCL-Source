@@ -16,6 +16,15 @@
       "tintColor": "FF5500",
       "versions": [
         {
+          "version": "2.5.88",
+          "buildVersion": "235",
+          "date": "2026-12-29T21:28:19+07:00",
+          "localizedDescription": "Log đã làm:\n- Làm lại toàn bộ đồ hoạ AutoMix theo hệ cầu nối hai deck trắng→cam\n- Vùng MIX waveform gradient, HUD dual-deck A→B khi hoà, bìa/title morph hai deck\n- Sheet chọn + Cài đặt thẻ phiên bản mới, pill/badge trạng thái, mini-player ring, badge hàng chờ, toast AutoMix\nChat Giao Diện và Hệ Thống phụ trách nội dung, tab Build IPA chỉ build.",
+          "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-235/MotlySCL-v2.5.88-build235-linux-trollstore.ipa",
+          "size": 8613315,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.5.87",
           "buildVersion": "234",
           "date": "2026-12-29T19:52:20+07:00",
@@ -97,11 +106,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "2.5.87",
-      "versionDate": "2026-12-29T19:52:20+07:00",
-      "versionDescription": "Log đã làm:\n- AutoMix 3 beta V8 (brain 3.48.0) là beta 3 duy nhất, bỏ V4/V6/V7\n- Sang sớm khi outro còn đầy lực, tránh cue intro trống; 1.0 mặc định, 1.1 beta giữ nguyên\nChat Giao Diện và Hệ Thống phụ trách nội dung, tab Build IPA chỉ build.",
-      "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-234/MotlySCL-v2.5.87-build234-linux-trollstore.ipa",
-      "size": 8563383
+      "version": "2.5.88",
+      "versionDate": "2026-12-29T21:28:19+07:00",
+      "versionDescription": "Log đã làm:\n- Làm lại toàn bộ đồ hoạ AutoMix theo hệ cầu nối hai deck trắng→cam\n- Vùng MIX waveform gradient, HUD dual-deck A→B khi hoà, bìa/title morph hai deck\n- Sheet chọn + Cài đặt thẻ phiên bản mới, pill/badge trạng thái, mini-player ring, badge hàng chờ, toast AutoMix\nChat Giao Diện và Hệ Thống phụ trách nội dung, tab Build IPA chỉ build.",
+      "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-235/MotlySCL-v2.5.88-build235-linux-trollstore.ipa",
+      "size": 8613315
     }
   ],
   "news": []
