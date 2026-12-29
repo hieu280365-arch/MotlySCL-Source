@@ -16,6 +16,15 @@
       "tintColor": "FF5500",
       "versions": [
         {
+          "version": "2.5.84",
+          "buildVersion": "231",
+          "date": "2026-12-29T08:57:09+07:00",
+          "localizedDescription": "Log đã làm:\n- AutoMix đồng bộ tempo theo TEMPO toàn cục\n- Deck A giữ tempo đã chỉnh, bài B khớp BPM hiệu dụng khi hoà, sang hẳn giữ nguyên tempo đã chỉnh\n- Chỉnh TEMPO giữa hoà đồng bộ cả hai deck\nChat Giao Diện và Hệ Thống phụ trách nội dung, tab Build IPA chỉ build.",
+          "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-231/MotlySCL-v2.5.84-build231-linux-trollstore.ipa",
+          "size": 8684006,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.5.83",
           "buildVersion": "230",
           "date": "2026-12-29T08:16:50+07:00",
@@ -61,11 +70,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "2.5.83",
-      "versionDate": "2026-12-29T08:16:50+07:00",
-      "versionDescription": "Log đã làm:\n- Khôi phục vuốt chuyển bài ở vùng bìa NowPlaying, chỉ khoá vuốt ở waveform\n- Vuốt xoá hàng chờ đổi thành trái sang phải\nChat Giao Diện và Hệ Thống phụ trách nội dung, tab Build IPA chỉ build.",
-      "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-230/MotlySCL-v2.5.83-build230-linux-trollstore.ipa",
-      "size": 8684378
+      "version": "2.5.84",
+      "versionDate": "2026-12-29T08:57:09+07:00",
+      "versionDescription": "Log đã làm:\n- AutoMix đồng bộ tempo theo TEMPO toàn cục\n- Deck A giữ tempo đã chỉnh, bài B khớp BPM hiệu dụng khi hoà, sang hẳn giữ nguyên tempo đã chỉnh\n- Chỉnh TEMPO giữa hoà đồng bộ cả hai deck\nChat Giao Diện và Hệ Thống phụ trách nội dung, tab Build IPA chỉ build.",
+      "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-231/MotlySCL-v2.5.84-build231-linux-trollstore.ipa",
+      "size": 8684006
     }
   ],
   "news": []
