@@ -16,6 +16,15 @@
       "tintColor": "FF5500",
       "versions": [
         {
+          "version": "2.5.83",
+          "buildVersion": "230",
+          "date": "2026-12-29T08:16:50+07:00",
+          "localizedDescription": "Log đã làm:\n- Khôi phục vuốt chuyển bài ở vùng bìa NowPlaying, chỉ khoá vuốt ở waveform\n- Vuốt xoá hàng chờ đổi thành trái sang phải\nChat Giao Diện và Hệ Thống phụ trách nội dung, tab Build IPA chỉ build.",
+          "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-230/MotlySCL-v2.5.83-build230-linux-trollstore.ipa",
+          "size": 8684378,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.5.82",
           "buildVersion": "229",
           "date": "2026-12-28T23:03:23+07:00",
@@ -52,11 +61,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "2.5.82",
-      "versionDate": "2026-12-28T23:03:23+07:00",
-      "versionDescription": "Log đã làm:\n- Sửa danh sách Bài đã thích chồng bóng ma\n- Tim bị SoundCloud chặn xác minh không bị xoá, giữ chờ đồng bộ\nChat Giao Diện và Hệ Thống phụ trách nội dung, tab Build IPA chỉ build.",
-      "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-229/MotlySCL-v2.5.82-build229-linux-trollstore.ipa",
-      "size": 8682083
+      "version": "2.5.83",
+      "versionDate": "2026-12-29T08:16:50+07:00",
+      "versionDescription": "Log đã làm:\n- Khôi phục vuốt chuyển bài ở vùng bìa NowPlaying, chỉ khoá vuốt ở waveform\n- Vuốt xoá hàng chờ đổi thành trái sang phải\nChat Giao Diện và Hệ Thống phụ trách nội dung, tab Build IPA chỉ build.",
+      "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-230/MotlySCL-v2.5.83-build230-linux-trollstore.ipa",
+      "size": 8684378
     }
   ],
   "news": []
