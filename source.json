@@ -16,6 +16,15 @@
       "tintColor": "FF5500",
       "versions": [
         {
+          "version": "3.0.89",
+          "buildVersion": "241",
+          "date": "2026-12-30T07:04:07+07:00",
+          "localizedDescription": "Log đã làm:\n- Thay 3 theme đồ hoạ AutoMix cũ bằng Hào quang (mặc định) / Sóng nhịp / Bàn DJ theo kết quả AI Studio\n- Giản lược thông tin\n- AutoMix v2.0 duy nhất\nChat Giao Diện và Hệ Thống phụ trách nội dung, tab Build IPA chỉ build.",
+          "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-241/MotlySCL-v3.0.89-build241-linux-trollstore.ipa",
+          "size": 8554126,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.9.89",
           "buildVersion": "240",
           "date": "2026-12-29T21:50:07+07:00",
@@ -115,11 +124,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "2.9.89",
-      "versionDate": "2026-12-29T21:50:07+07:00",
-      "versionDescription": "Log đã làm:\n- 3 theme đồ hoạ AutoMix Tối giản/Sân khấu/Đĩa than chọn trong Cài đặt\n- AutoMix v2.0 duy nhất\nChat Giao Diện và Hệ Thống phụ trách nội dung, tab Build IPA chỉ build.",
-      "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-240/MotlySCL-v2.9.89-build240-linux-trollstore.ipa",
-      "size": 8544224
+      "version": "3.0.89",
+      "versionDate": "2026-12-30T07:04:07+07:00",
+      "versionDescription": "Log đã làm:\n- Thay 3 theme đồ hoạ AutoMix cũ bằng Hào quang (mặc định) / Sóng nhịp / Bàn DJ theo kết quả AI Studio\n- Giản lược thông tin\n- AutoMix v2.0 duy nhất\nChat Giao Diện và Hệ Thống phụ trách nội dung, tab Build IPA chỉ build.",
+      "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-241/MotlySCL-v3.0.89-build241-linux-trollstore.ipa",
+      "size": 8554126
     }
   ],
   "news": []
