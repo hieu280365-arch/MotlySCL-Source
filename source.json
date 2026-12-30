@@ -16,6 +16,15 @@
       "tintColor": "FF5500",
       "versions": [
         {
+          "version": "3.1.89",
+          "buildVersion": "242",
+          "date": "2026-12-30T07:13:53+07:00",
+          "localizedDescription": "Log đã làm:\n- Tích hợp đầy đủ code đồ hoạ AutoMix AI Studio thật: 3 theme Hào quang/Sóng nhịp/Bàn DJ, sắc tố bìa thật, waveform/cue/mini-player/hàng chờ theo theme\n- Thay phần tự dựng ở build 241\n- AutoMix v2.0 duy nhất\nChat Giao Diện và Hệ Thống phụ trách nội dung, tab Build IPA chỉ build.",
+          "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-242/MotlySCL-v3.1.89-build242-linux-trollstore.ipa",
+          "size": 8616149,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "3.0.89",
           "buildVersion": "241",
           "date": "2026-12-30T07:04:07+07:00",
@@ -124,11 +133,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "3.0.89",
-      "versionDate": "2026-12-30T07:04:07+07:00",
-      "versionDescription": "Log đã làm:\n- Thay 3 theme đồ hoạ AutoMix cũ bằng Hào quang (mặc định) / Sóng nhịp / Bàn DJ theo kết quả AI Studio\n- Giản lược thông tin\n- AutoMix v2.0 duy nhất\nChat Giao Diện và Hệ Thống phụ trách nội dung, tab Build IPA chỉ build.",
-      "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-241/MotlySCL-v3.0.89-build241-linux-trollstore.ipa",
-      "size": 8554126
+      "version": "3.1.89",
+      "versionDate": "2026-12-30T07:13:53+07:00",
+      "versionDescription": "Log đã làm:\n- Tích hợp đầy đủ code đồ hoạ AutoMix AI Studio thật: 3 theme Hào quang/Sóng nhịp/Bàn DJ, sắc tố bìa thật, waveform/cue/mini-player/hàng chờ theo theme\n- Thay phần tự dựng ở build 241\n- AutoMix v2.0 duy nhất\nChat Giao Diện và Hệ Thống phụ trách nội dung, tab Build IPA chỉ build.",
+      "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-242/MotlySCL-v3.1.89-build242-linux-trollstore.ipa",
+      "size": 8616149
     }
   ],
   "news": []
