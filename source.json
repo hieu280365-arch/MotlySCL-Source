@@ -16,6 +16,15 @@
       "tintColor": "FF5500",
       "versions": [
         {
+          "version": "3.3.89",
+          "buildVersion": "244",
+          "date": "2026-12-31T15:52:44+07:00",
+          "localizedDescription": "Log đã làm:\n- Dòng sóng hợp nhất là giao diện AutoMix duy nhất, bỏ 3 theme Tràn bìa/Tâm sóng/Lật thẻ\n- Sửa xung đột đổi ảnh bìa: Thẻ nổi/Đĩa than/Tràn viền áp dụng mọi lúc kể cả khi bật AutoMix, vào hoà bìa chuyển mượt trong đúng kiểu đó\n- Sóng A trên B dưới gương cuộn về playhead cố định giữa, teng nhập một đường cam; mini-player hai bìa vệt sóng nối khi sắp hoà\n- AutoMix v2.0 duy nhất\nChat Giao Diện và Hệ Thống phụ trách nội dung, tab Build IPA chỉ build.",
+          "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-244/MotlySCL-v3.3.89-build244-linux-trollstore.ipa",
+          "size": 8519655,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "3.2.89",
           "buildVersion": "243",
           "date": "2026-12-30T22:05:06+07:00",
@@ -142,11 +151,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "3.2.89",
-      "versionDate": "2026-12-30T22:05:06+07:00",
-      "versionDescription": "Log đã làm:\n- Đồ hoạ AutoMix vòng 2 sạch/dễ nhìn: 3 theme Tràn bìa (mặc định)/Tâm sóng/Lật thẻ\n- Bỏ màu trích bìa và hiệu ứng chồng, chữ rõ, bìa là tâm điểm\n- AutoMix v2.0 duy nhất\nChat Giao Diện và Hệ Thống phụ trách nội dung, tab Build IPA chỉ build.",
-      "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-243/MotlySCL-v3.2.89-build243-linux-trollstore.ipa",
-      "size": 8626217
+      "version": "3.3.89",
+      "versionDate": "2026-12-31T15:52:44+07:00",
+      "versionDescription": "Log đã làm:\n- Dòng sóng hợp nhất là giao diện AutoMix duy nhất, bỏ 3 theme Tràn bìa/Tâm sóng/Lật thẻ\n- Sửa xung đột đổi ảnh bìa: Thẻ nổi/Đĩa than/Tràn viền áp dụng mọi lúc kể cả khi bật AutoMix, vào hoà bìa chuyển mượt trong đúng kiểu đó\n- Sóng A trên B dưới gương cuộn về playhead cố định giữa, teng nhập một đường cam; mini-player hai bìa vệt sóng nối khi sắp hoà\n- AutoMix v2.0 duy nhất\nChat Giao Diện và Hệ Thống phụ trách nội dung, tab Build IPA chỉ build.",
+      "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-244/MotlySCL-v3.3.89-build244-linux-trollstore.ipa",
+      "size": 8519655
     }
   ],
   "news": []
