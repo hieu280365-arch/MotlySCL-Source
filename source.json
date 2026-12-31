@@ -16,6 +16,15 @@
       "tintColor": "FF5500",
       "versions": [
         {
+          "version": "3.3.91",
+          "buildVersion": "246",
+          "date": "2026-12-31T17:57:38+07:00",
+          "localizedDescription": "Log đã làm:\n- Làm lại thanh báo hiệu đoạn AutoMix trên waveform: vùng MIX hoà vào sóng chuyển màu, sợi chỉ nối mốc bắt đầu tới teng, nhãn MIX nhỏ gọn\n- Thêm phát ngẫu nhiên cho nhạc Drive/nhạc máy/hàng chờ: xáo thật tránh bài vừa nghe, tắt khôi phục thứ tự gốc, lưu trạng thái\n- AutoMix v2.0 duy nhất\nChat Giao Diện và Hệ Thống phụ trách nội dung, tab Build IPA chỉ build.",
+          "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-246/MotlySCL-v3.3.91-build246-linux-trollstore.ipa",
+          "size": 8589845,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "3.3.90",
           "buildVersion": "245",
           "date": "2026-12-31T17:38:19+07:00",
@@ -160,11 +169,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "3.3.90",
-      "versionDate": "2026-12-31T17:38:19+07:00",
-      "versionDescription": "Log đã làm:\n- Đồ hoạ AutoMix Điểm rơi từ AI Studio vòng đột phá: sân khấu dồn nén theo đúng kiểu ảnh bìa đang chọn\n- Đúng teng bìa B bật nảy + xung trắng-cam + tia sáng ngang + haptic\n- Mini-player thanh Điểm rơi\n- AutoMix v2.0 duy nhất\nChat Giao Diện và Hệ Thống phụ trách nội dung, tab Build IPA chỉ build.",
-      "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-245/MotlySCL-v3.3.90-build245-linux-trollstore.ipa",
-      "size": 8567262
+      "version": "3.3.91",
+      "versionDate": "2026-12-31T17:57:38+07:00",
+      "versionDescription": "Log đã làm:\n- Làm lại thanh báo hiệu đoạn AutoMix trên waveform: vùng MIX hoà vào sóng chuyển màu, sợi chỉ nối mốc bắt đầu tới teng, nhãn MIX nhỏ gọn\n- Thêm phát ngẫu nhiên cho nhạc Drive/nhạc máy/hàng chờ: xáo thật tránh bài vừa nghe, tắt khôi phục thứ tự gốc, lưu trạng thái\n- AutoMix v2.0 duy nhất\nChat Giao Diện và Hệ Thống phụ trách nội dung, tab Build IPA chỉ build.",
+      "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-246/MotlySCL-v3.3.91-build246-linux-trollstore.ipa",
+      "size": 8589845
     }
   ],
   "news": []
