@@ -16,6 +16,15 @@
       "tintColor": "FF5500",
       "versions": [
         {
+          "version": "3.3.93",
+          "buildVersion": "248",
+          "date": "2027-01-01T11:46:55+07:00",
+          "localizedDescription": "Log đã làm:\n- Port các mục đạt từ Unslop Test 1: bỏ nút Đăng lại giả, sửa playlist nói thật chưa lưu\n- Lỗi tải gợi ý/tìm kiếm tách khỏi trạng thái rỗng; nút tai nghe disabled khi chưa có bài\n- Ô tìm 44pt, avatar Thư viện bấm được, toggle cam, bỏ eyebrow lặp/IN HOA\n- Icon Khám phá radio, giảm viền/card lồng; giữ nguyên sửa tua MIX build 247\nChat Giao Diện và Hệ Thống phụ trách nội dung, tab Build IPA chỉ build.",
+          "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-248/MotlySCL-v3.3.93-build248-linux-trollstore.ipa",
+          "size": 8592037,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "3.3.92",
           "buildVersion": "247",
           "date": "2027-01-01T11:20:09+07:00",
@@ -178,11 +187,11 @@
           "minOSVersion": "16.0"
         }
       ],
-      "version": "3.3.92",
-      "versionDate": "2027-01-01T11:20:09+07:00",
-      "versionDescription": "Log đã làm:\n- Tua thả tay vào vùng MIX/sát điểm hoà tự đưa về điểm chuẩn bị AutoMix trước mixStart 12 giây kèm thông báo\n- Chạm nhãn MIX tới điểm chuẩn bị; bài B/plan chuẩn bị ngay\n- Tua xa qua hẳn teng không bị can thiệp\nChat Giao Diện và Hệ Thống phụ trách nội dung, tab Build IPA chỉ build.",
-      "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-247/MotlySCL-v3.3.92-build247-linux-trollstore.ipa",
-      "size": 8592102
+      "version": "3.3.93",
+      "versionDate": "2027-01-01T11:46:55+07:00",
+      "versionDescription": "Log đã làm:\n- Port các mục đạt từ Unslop Test 1: bỏ nút Đăng lại giả, sửa playlist nói thật chưa lưu\n- Lỗi tải gợi ý/tìm kiếm tách khỏi trạng thái rỗng; nút tai nghe disabled khi chưa có bài\n- Ô tìm 44pt, avatar Thư viện bấm được, toggle cam, bỏ eyebrow lặp/IN HOA\n- Icon Khám phá radio, giảm viền/card lồng; giữ nguyên sửa tua MIX build 247\nChat Giao Diện và Hệ Thống phụ trách nội dung, tab Build IPA chỉ build.",
+      "downloadURL": "https://github.com/hieu280365-arch/MotlySCL-Source/releases/download/build-248/MotlySCL-v3.3.93-build248-linux-trollstore.ipa",
+      "size": 8592037
     }
   ],
   "news": []
